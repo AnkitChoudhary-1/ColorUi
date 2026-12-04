@@ -1,0 +1,10 @@
+/work/android-lab-*/
+/work/.build.*/
+/work/zygote-run.*/
+/work/*.aarch64
+/work/*.x86_64
+/work/*.jar
+/work/*.so
+/work/*.log
+/work/*.summary
+/work/__pycache__/
